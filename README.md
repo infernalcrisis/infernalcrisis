@@ -1,3 +1,3 @@
-<p align="center"> <img width="736" height="400" alt="adfb87f6c9793e3804358ea10654685a" src="https://cdn.discordapp.com/attachments/896334295327723570/1584559544816636016/1000023098.png?ex=6b2a7793&is=6b292613&hm=01804bbcd2f2e8797c885e13bbf4e5415ac4f2bf217b365ef4618d298bef768c&" />
+<p align="center"> <img width="150" height="100" alt="adfb87f6c9793e3804358ea10654685a" src="https://cdn.discordapp.com/attachments/896334295327723570/1584559544816636016/1000023098.png?ex=6b2a7793&is=6b292613&hm=01804bbcd2f2e8797c885e13bbf4e5415ac4f2bf217b365ef4618d298bef768c&" />
 <br>
   working on graphics....
