@@ -1,3 +1,3 @@
-<p align="center"> <img width="140" height="110" alt="adfb87f6c9793e3804358ea10654685a" src="https://cdn.discordapp.com/attachments/896334295327723570/1584559544816636016/1000023098.png?ex=6b2a7793&is=6b292613&hm=01804bbcd2f2e8797c885e13bbf4e5415ac4f2bf217b365ef4618d298bef768c&" />
+<p align="center"> <img width="520" height="299" alt="adfb87f6c9793e3804358ea10654685a" src="https://cdn.discordapp.com/attachments/896334295327723570/1584780377812373594/Untitled509_20261222114850.png?ex=6b2b453d&is=6b29f3bd&hm=71d508f15aee00b2b513921f81519e3fc53c29d174fe11768571aa287da9b0fd" />
 <br>
-  working on graphics....
+  sign my strawpage for an apple
